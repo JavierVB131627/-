@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "השולחן שלנו — תפריטי שישי ושבת",
+  "short_name": "השולחן שלנו",
+  "description": "ניהול ארוחות שישי ושבת, המלצות, מתכונים ורשימת קניות",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f7f2ea",
+  "theme_color": "#73543a",
+  "lang": "he",
+  "dir": "rtl",
+  "categories": ["food", "lifestyle"],
+  "icons": [
+    {"src": "/static/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "/static/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
